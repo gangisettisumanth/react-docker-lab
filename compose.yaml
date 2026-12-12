@@ -1,0 +1,13 @@
+
+services:
+  react-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: employee-dashboard
+
+    ports:
+      - "8080:10000"
+
+    restart: unless-stopped
